@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/logo.png" width="160" alt="Pak Technologies">
+<img src="https://github.com/Pak-Technologies/.github/blob/main/assets/logo.png?raw=true" width="160" alt="Pak Technologies">
 
 # P A K &nbsp; T E C H N O L O G I E S
 
